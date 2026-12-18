@@ -105,11 +105,11 @@ HTML = """<!DOCTYPE html>
 </div>
 <div class="season-bar show" id="seasonBar">
   <span class="lbl">시즌 선택</span>
-  <button class="season-btn active" data-url="INBOUND_URL_PLACEHOLDER" onclick="switchSeason(this)">26F</button>
-  <button class="season-btn" data-url="INBOUND_27S_URL_PLACEHOLDER" onclick="switchSeason(this)">27S</button>
+  <button class="season-btn" data-url="INBOUND_URL_PLACEHOLDER" onclick="switchSeason(this)">26F</button>
+  <button class="season-btn active" data-url="INBOUND_27S_URL_PLACEHOLDER" onclick="switchSeason(this)">27S</button>
 </div>
 <div class="frame-wrap">
-  <iframe id="frame0" class="active" src="INBOUND_URL_PLACEHOLDER" title="입고계획 대시보드"></iframe>
+  <iframe id="frame0" class="active" src="INBOUND_27S_URL_PLACEHOLDER" title="입고계획 대시보드"></iframe>
   <iframe id="frame1" src="EAN_URL_PLACEHOLDER" title="EAN 자동생성기"></iframe>
 </div>
 
